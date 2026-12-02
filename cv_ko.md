@@ -60,7 +60,7 @@ Turtleship Inc., 서울
 
 **시스템:** Linux, Docker, OpenStack, vLLM  
 **프로그래밍:** Python, C/C++; Java, JavaScript, TypeScript  
-**머신러닝·실험:** PyTorch, scikit-learn, NumPy, joblib  
+**머신러닝:** PyTorch, scikit-learn, NumPy, joblib  
 **개발:** Git, GitHub Actions; React.js, Next.js, NestJS, Spring
 
 ## 주요 수상 및 장학 (Selected Awards & Honors)

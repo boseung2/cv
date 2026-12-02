@@ -61,7 +61,7 @@ Seoul, South Korea
 
 **Systems:** Linux, Docker, OpenStack, vLLM  
 **Programming:** Python, C/C++; Java, JavaScript, TypeScript  
-**Machine learning & experiments:** PyTorch, scikit-learn, NumPy, joblib  
+**Machine Learning:** PyTorch, scikit-learn, NumPy, joblib  
 **Development:** Git, GitHub Actions; React.js, Next.js, NestJS, Spring
 
 ## Selected Awards & Honors
