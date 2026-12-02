@@ -72,6 +72,10 @@ Seoul, South Korea
 
 **Startup Idea Challenge, Excellence Award**, Ministry of SMEs and Startups | 2025
 
+**Honam IS Hackathon, Excellence Award**, Honam ICT Innovation Square | 2025
+
+**Digital Idea & New Technology Contest, Special Prize**, Jeonju ICT Innovation Square | 2025
+
 **President's Award for Academic Excellence**, JBNU | 2025
 
 **JBNUPC Programming Contest, Special Prize**, JBNU | 2026
@@ -79,10 +83,6 @@ Seoul, South Korea
 **TBM Startup Camp, Gold Prize**, JBNU | 2026
 
 **Outstanding Career Club, Club Excellence Award**, JBNU | 2026
-
-**Honam IS Hackathon, Excellence Award**, Honam ICT Innovation Square | 2025
-
-**Digital Idea & New Technology Contest, Special Prize**, Jeonju ICT Innovation Square | 2025
 
 **SW/AI Competition, Gold Prize**, JBNU | 2025
 
